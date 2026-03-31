@@ -1,0 +1,27 @@
+{% extends "layouts/main.html" %}
+
+{% block content %}
+<h1 class="govuk-heading-l">Enter your details</h1>
+
+<form action="status.html" method="get">
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="reference">
+      Application reference number
+    </label>
+    <input class="govuk-input" id="reference" name="reference" type="text" required>
+  </div>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="dob">
+      Date of birth
+    </label>
+    <input class="govuk-input" id="dob" name="dob" type="text" required>
+  </div>
+
+  <button class="govuk-button" data-module="govuk-button">
+    Continue
+  </button>
+
+</form>
+{% endblock %}

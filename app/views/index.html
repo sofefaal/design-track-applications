@@ -1,3 +1,5 @@
+
+
 {% extends "layouts/main.html" %}
 
 {% set pageName="Home" %}
@@ -7,13 +9,16 @@
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-two-thirds">
 
-    {% include "govuk-prototype-kit/includes/homepage-top.njk" %}
+    <h1 class="govuk-heading-l">Track your application</h1>
 
-    <h1 class="govuk-heading-xl">
-      {{ serviceName }}
-    </h1>
+    <p class="govuk-body">
+      Use this service to track your passport or benefits application.
+    </p>
 
-    {% include "govuk-prototype-kit/includes/homepage-bottom.njk" %}
+    <a href="enter-details.html" class="govuk-button" data-module="govuk-button">
+      Start now
+    </a>
+
   </div>
 </div>
 

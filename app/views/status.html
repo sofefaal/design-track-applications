@@ -1,0 +1,19 @@
+{% extends "layouts/main.html" %}
+
+{% block content %}
+<h1 class="govuk-heading-l">Application status</h1>
+
+<div class="status-highlight">
+  <p class="govuk-body">
+    Application reference <strong>{{ request.query.reference }}</strong> is currently <strong>In progress</strong>.
+  </p>
+
+  <ul class="govuk-list govuk-list--bullet">
+    <li>Application received</li>
+    <li>Being processed</li>
+    <li>Decision pending</li>
+  </ul>
+</div>
+
+<a href="/" class="govuk-link">Track another application</a>
+{% endblock %}
